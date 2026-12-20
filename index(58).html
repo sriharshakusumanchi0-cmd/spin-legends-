@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>SPIN LEGENDS</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="cv"></canvas>
+<div id="menu" class="scr"><h1>SPIN LEGENDS</h1>
+<input id="nm" maxlength="12" placeholder="Username"><div id="prof"></div>
+<button id="bMp">PLAY MULTIPLAYER</button><button id="bCol">COLLECTION</button><button id="bSet">SETTINGS</button></div>
+<div id="mp" class="scr" hidden><h2>MULTIPLAYER</h2><button id="bCr">CREATE ROOM</button>
+<button id="bJr">JOIN ROOM</button><div class="row" id="jbox" style="display:none"><input id="jc" maxlength="5" placeholder="ROOM CODE" style="text-transform:uppercase;width:150px"><button id="bJn">GO</button></div>
+<button id="bBot">PLAY WITH BOT</button><p id="mpm"></p><button class="back">BACK</button></div>
+<div id="lobby" class="scr" hidden><h2>ROOM <span id="code"></span></h2><div id="ppl"></div>
+<h3>Your Beyblade</h3><div id="pick" class="row"></div>
+<h3>Stadium <small id="sth">(host picks)</small></h3><div id="stp" class="row"></div>
+<button id="bStart">START BATTLE</button><button id="bLeave">LEAVE</button></div>
+<div id="col" class="scr" hidden style="justify-content:flex-end"><h2 id="cn"></h2><div id="cs"></div><div class="row"><button id="cp">&lt;</button><button id="cu">USE THIS</button><button id="cx">&gt;</button></div><button class="back">BACK</button></div>
+<div id="set" class="scr" hidden><h2>SETTINGS</h2><button id="sSnd"></button><button id="sHq"></button><button class="back">BACK</button></div>
+<div id="hud" hidden><div id="top"><div class="pl"><span id="n0"></span> <b class="num" id="v0"></b><div class="bar"><i id="h0"></i></div><div class="bar"><i id="k0"></i></div><div class="bar s"><i id="e0"></i></div></div><div id="sc">0 - 0</div><div class="pl r"><span id="n1"></span> <b class="num" id="v1"></b><div class="bar"><i id="h1"></i></div><div class="bar"><i id="k1"></i></div><div class="bar s"><i id="e1"></i></div></div></div>
+<div id="msg"></div><div id="fl"></div><button id="lv">EXIT</button>
+<div id="ctl"><div id="joy"><div id="knob"></div></div><button class="ab" id="bD"><i>🛡</i>DEFEND</button><button class="ab" id="bA"><i>⚔</i>ATTACK</button><button class="ab" id="bS"><i>✨</i>SPECIAL</button></div></div>
+<div id="end" class="scr" hidden><h1 id="et" style="font-size:clamp(34px,10vw,70px)"></h1><h3 id="er"></h3><h2 id="es"></h2><button id="bRm">REMATCH</button><button id="bMenu">MAIN MENU</button></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="game.js"></script>
+</body></html>
